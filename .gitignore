@@ -1,0 +1,29 @@
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Local configuration
+.env
+.env.*
+*.p12
+*.jks
+*.pem
+
+# Editors
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+out/
+nbproject/private/
+nbbuild/
+dist/
+nbdist/

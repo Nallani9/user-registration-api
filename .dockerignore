@@ -1,0 +1,10 @@
+*
+!pom.xml
+!dbscripts/
+!dbscripts/schema.sql
+!src/
+!src/**
+**/*.p12
+**/*.pem
+**/*.jks
+**/.env*
